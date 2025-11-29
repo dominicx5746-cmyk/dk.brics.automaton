@@ -1,4 +1,4 @@
-package dk.brics.automaton;
+package user.brics.automaton;
 
 import static dk.brics.automaton.RunAutomatonTest.NOT_MATCHED;
 import static org.junit.jupiter.api.Assertions.assertEquals;
